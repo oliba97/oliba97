@@ -1,5 +1,9 @@
 ## Hi there, my name is Olga Bartova 👋
 
+### SEO & AI Search Visibility Consultant
+
+I help teams grow by combining technical SEO, analytics (GA4/GSC/BigQuery), and AI search visibility (AEO / LLM discovery) — with a strong focus on healthcare & pharma (YMYL, E-E-A-T).
+
 <!--
 **oliba97/oliba97** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
