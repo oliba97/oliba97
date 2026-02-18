@@ -1,4 +1,4 @@
-## Hi there, my name is Olga Bartova 👋
+## Hi there 👋 My name is Olga Bartova 👩🏽‍💻 
 
 ### SEO & AI Search Visibility Consultant
 
